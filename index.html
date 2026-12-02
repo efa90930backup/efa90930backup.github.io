@@ -1,0 +1,73 @@
+# i forgot how to write html lol so template
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tech & Setup Guides</title>
+  <link rel="stylesheet" href="https://jsdelivr.net">
+  <style>
+    /* Minimal tweaks for a clean docs look */
+    body { padding-top: 2rem; padding-bottom: 4rem; }
+    .callout {
+      padding: 1rem 1.25rem;
+      border-left: 4px solid var(--pico-primary);
+      background: var(--pico-card-background-color);
+      border-radius: 0.4rem;
+      margin-bottom: 1.5rem;
+    }
+    details summary { font-weight: 600; font-size: 1.1rem; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Setup & De-Bloat Guides</h1>
+      <p>Read the section for your device before messaging me.</p>
+    </header>
+
+    <div class="callout">
+      <strong>Rule #1 — How to Download from GitHub:</strong><br>
+      Click <strong>Releases</strong> on the right side of the page, ignore <code>Source code</code>, and pick your OS:
+      <ul>
+        <li><strong>Windows:</strong> <code>x86_64</code> or <code>x64</code> ending in <code>.exe</code> or <code>.msi</code></li>
+        <li><strong>Mac (Apple Silicon):</strong> <code>arm64</code> or <code>aarch64</code> ending in <code>.dmg</code></li>
+        <li><strong>iPhone / iPad:</strong> <code>.ipa</code></li>
+      </ul>
+    </div>
+
+    <details open>
+      <summary role="button" class="outline">Ad-Free Spotify / iOS Sideloading (SideStore)</summary>
+      <article>
+        <ol>
+          <li>Make a <strong>throwaway Apple ID</strong> (do not use your main iCloud account).</li>
+          <li>Follow the official <a href="https://sidestore.io" target="_blank">SideStore Setup Guide</a> using <strong>iloader</strong> on your computer.</li>
+          <li>Grab your <code>.ipa</code> file, share it to SideStore on your phone, and make sure LocalDevVPN is active when refreshing.</li>
+        </ol>
+      </article>
+    </details>
+
+    <details>
+      <summary role="button" class="outline">Debloating Windows 11</summary>
+      <article>
+        <ol>
+          <li>Right-click the Start button and open <strong>Terminal (Admin)</strong>.</li>
+          <li>Run <a href="https://christitus.com" target="_blank">Chris Titus Tech's WinUtil</a> using the command listed on his site.</li>
+          <li>Under the <strong>Tweaks</strong> tab, click <strong>Standard</strong>, then hit <strong>Run Tweaks</strong> and reboot.</li>
+        </ol>
+      </article>
+    </details>
+
+    <details>
+      <summary role="button" class="outline">Switching to Linux (Gaming Desktop)</summary>
+      <article>
+        <ol>
+          <li><strong>Check your games first:</strong> Search your main multiplayer games on <a href="https://areweanticheatyet.com" target="_blank">Are We Anti-Cheat Yet?</a> (kernel anti-cheat games like Valorant/Fortnite won't run).</li>
+          <li><strong>Download the ISO:</strong> Grab <a href="https://pika-os.com" target="_blank">PikaOS (KDE Plasma)</a> — pick the <strong>NVIDIA ISO</strong> if you have an NVIDIA GPU, or the standard ISO for AMD.</li>
+          <li><strong>Flash to USB:</strong> Use <a href="https://rufus.ie" target="_blank">Rufus</a> (Windows) or <a href="https://balena.io" target="_blank">BalenaEtcher</a> (Mac) to flash the ISO onto an empty USB drive, then boot from it.</li>
+        </ol>
+      </article>
+    </details>
+  </main>
+</body>
+</html>
