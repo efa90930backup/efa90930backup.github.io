@@ -67,10 +67,13 @@
       <summary role="button" class="outline">Switching to Linux</summary>
       <article>
         <div class="tabs">
-          <button onclick="openTab(this, 'linux-install')">distro &amp; iso install guide</button>
+          <button onclick="openTab(this, 'linux-decision')">should i use linux?</button>
+          <button class="outline" onclick="openTab(this, 'linux-install')">distro &amp; iso install</button>
            <button class="outline" onclick="openTab(this, 'linux-distro-install')">installing your distro</button>
           <button class="outline" onclick="openTab(this, 'linux-sbctl')">secure boot (sbctl)</button>
         </div>
+        
+        <div id="linux-decision" class="tab-panel active">
 
         <div id="linux-install" class="tab-panel active">
           <ol>
