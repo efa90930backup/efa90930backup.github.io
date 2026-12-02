@@ -14,10 +14,23 @@
       background: var(--pico-card-background-color);
       border-radius: 0.4rem;
       margin-bottom: 1.5rem;
+      .tabs { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
+      .tabs button { width: auto; padding: 0.4rem 0.9rem; margin-bottom: 0; }
+      .tab-panel { display: none; }
+      .tab-panel.active { display: block; }
     }
     details summary { font-weight: 600; font-size: 1.1rem; }
   </style>
 </head>
+  <script>
+  function openTab(btn, panelId) {
+    const container = btn.closest('article');
+    container.querySelectorAll('.tabs button').forEach(b => b.classList.add('outline'));
+    container.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    btn.classList.remove('outline');
+    container.querySelector('#' + panelId).classList.add('active');
+  }
+</script>
 <body>
   <main class="container">
     <header>
