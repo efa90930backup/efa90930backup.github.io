@@ -1,10 +1,9 @@
-# i forgot how to write html lol so template
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tech & Setup Guides</title>
+  <title>teenagers guide to free and open source software</title>
   <link rel="stylesheet" href="https://jsdelivr.net">
   <style>
     /* Minimal tweaks for a clean docs look */
@@ -22,15 +21,15 @@
 <body>
   <main class="container">
     <header>
-      <h1>Setup & De-Bloat Guides</h1>
-      <p>Read the section for your device before messaging me.</p>
+      <h1>Guides for Everything</h1>
+      <p>Please read, I know I don't want to either but you lowkey need this in life</p>
     </header>
 
     <div class="callout">
-      <strong>Rule #1 — How to Download from GitHub:</strong><br>
+      <strong>Downloading from GitHub:</strong><br>
       Click <strong>Releases</strong> on the right side of the page, ignore <code>Source code</code>, and pick your OS:
       <ul>
-        <li><strong>Windows:</strong> <code>x86_64</code> or <code>x64</code> ending in <code>.exe</code> or <code>.msi</code></li>
+        <li><strong>Windows:</strong> <code>x86_64</code> or <code>x64</code> ending in preferably <code>.exe</code>, but <code>.msi</code> works too</li>
         <li><strong>Mac (Apple Silicon):</strong> <code>arm64</code> or <code>aarch64</code> ending in <code>.dmg</code></li>
         <li><strong>iPhone / iPad:</strong> <code>.ipa</code></li>
       </ul>
@@ -42,7 +41,7 @@
         <ol>
           <li>Make a <strong>throwaway Apple ID</strong> (do not use your main iCloud account).</li>
           <li>Follow the official <a href="https://sidestore.io" target="_blank">SideStore Setup Guide</a> using <strong>iloader</strong> on your computer.</li>
-          <li>Grab your <code>.ipa</code> file, share it to SideStore on your phone, and make sure LocalDevVPN is active when refreshing.</li>
+          <li>Grab your <code>.ipa</code> file, enable LocalDevVPN if you haven't already, open SideStore, click onto the apps section, press the plus, select your .ipa, and make sure LocalDevVPN is active when refreshing.</li>
         </ol>
       </article>
     </details>
@@ -51,9 +50,9 @@
       <summary role="button" class="outline">Debloating Windows 11</summary>
       <article>
         <ol>
-          <li>Right-click the Start button and open <strong>Terminal (Admin)</strong>.</li>
-          <li>Run <a href="https://christitus.com" target="_blank">Chris Titus Tech's WinUtil</a> using the command listed on his site.</li>
-          <li>Under the <strong>Tweaks</strong> tab, click <strong>Standard</strong>, then hit <strong>Run Tweaks</strong> and reboot.</li>
+          <li>Press the Windows key, search up <strong>Powershell</strong> and press <strong>Run as Administrator</strong>.</li>
+          <li>Run <a href="https://christitus.com" target="_blank">Chris Titus Tech's debloater</a> using the command listed on his site.</li>
+          <li>Under the <strong>Tweaks</strong> tab, click <strong>Standard</strong>, then press <strong>Run Tweaks</strong> and reboot.</li>
         </ol>
       </article>
     </details>
@@ -62,8 +61,15 @@
       <summary role="button" class="outline">Switching to Linux (Gaming Desktop)</summary>
       <article>
         <ol>
-          <li><strong>Check your games first:</strong> Search your main multiplayer games on <a href="https://areweanticheatyet.com" target="_blank">Are We Anti-Cheat Yet?</a> (kernel anti-cheat games like Valorant/Fortnite won't run).</li>
-          <li><strong>Download the ISO:</strong> Grab <a href="https://pika-os.com" target="_blank">PikaOS (KDE Plasma)</a> — pick the <strong>NVIDIA ISO</strong> if you have an NVIDIA GPU, or the standard ISO for AMD.</li>
+          <li><strong>Check your games first:</strong> Search your main multiplayer games on <a href="https://areweanticheatyet.com" target="_blank">Are We Anti-Cheat Yet?</a>. If you want to play valorant, just don't switch to linux. If you want to play fortnite, you will have to wait as Linux support isn't out yet.</li>
+          <li><strong>What Distro do I pick?</strong><br>
+            <li>firstly, a distro is a kernel, basically put, every distro can look the same or look entirely different, it's just a matter of how you want to install your apps, stability, or personal preference</li>
+            <li><strong>Pop!_OS</strong> if you just want something that works and don't want to look at a terminal all day (eugh), keep in mind that the desktop will look pretty different compared to windows, and this distro is on a long term support version, so you won't get the newest stuff.
+            <li><strong>Bazzite</strong> if you're afraid your desktop will spontaneously combust, it's immutable (you can't change system files) so it's almost impossible to break.
+            <li><strong>Nobara</strong> if you want a bit more performance and control while still having a pretty stable desktop that won't break on you.
+            <li><strong>CachyOS</strong> if you believe in your heart that you are true hackerman (or you are okay with computers and willing to learn basic terminal commands) and want the most performance, this is the distro for you.
+          <li><strong>Download the ISO:</strong> Grab <a href="insert url here" target="_blank">your favorite distro</a>, depending on the distro, they might care about what GPU you have.
+          <li>if the iso doesn't explicitly list NVIDIA or AMD in the name, just pick whichever version you like the most. If it does, pick the <strong>NVIDIA ISO</strong> if you have an NVIDIA GPU, or the standard ISO for AMD.</li>
           <li><strong>Flash to USB:</strong> Use <a href="https://rufus.ie" target="_blank">Rufus</a> (Windows) or <a href="https://balena.io" target="_blank">BalenaEtcher</a> (Mac) to flash the ISO onto an empty USB drive, then boot from it.</li>
         </ol>
       </article>
