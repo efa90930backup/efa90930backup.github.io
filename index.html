@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>teenagers guide to free and open source software</title>
-  <link rel="stylesheet" href="https://jsdelivr.net">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
   <style>
     /* minimal tweaks for a clean docs look */
     body { padding-top: 2rem; padding-bottom: 4rem; }
@@ -67,7 +67,8 @@
       <summary role="button" class="outline">Switching to Linux</summary>
       <article>
         <div class="tabs">
-          <button onclick="openTab(this, 'linux-install')">distro &amp; install guide</button>
+          <button onclick="openTab(this, 'linux-install')">distro &amp; iso install guide</button>
+           <button onclick="openTab(this, 'linux-distro-install')">installing your distro</button>
           <button class="outline" onclick="openTab(this, 'linux-sbctl')">secure boot (sbctl)</button>
         </div>
 
@@ -93,6 +94,9 @@
           </ol>
         </div>
 
+        <div id="linux-distro-install" class="tab-panel">
+        </div>
+
         <div id="linux-sbctl" class="tab-panel">
           <p><strong>only for arch / cachyos users</strong> who want secure boot turned back on for windows 11 dual-booting. put secure boot into <strong>Setup Mode</strong> (clear keys) in your bios first. i cannot help you with finding the setup mode button in your bios, please look up your motherboard manufacturer to see where the hell they hid it.</p>
           <ol>
@@ -104,7 +108,7 @@ sbctl status</code></pre>
               <pre><code>sudo sbctl create-keys
 sudo sbctl enroll-keys -m</code></pre>
             </li>
-            <li><strong>verify and sign your kernel + bootloader with <code>-s</code> (auto-resigns on updates):</strong>
+            <li><strong>verify that stuff worked and you're not fried with <code>-s</code> (auto-resigns on updates):</strong>
               <pre><code>sudo sbctl verify
 sudo sbctl sign -s /boot/vmlinuz-linux-cachyos
 sudo sbctl sign -s /boot/EFI/BOOT/BOOTX64.EFI</code></pre>
